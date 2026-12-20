@@ -22,5 +22,5 @@ End-to-end data analytics project built using **MySQL** and **Power BI** on the 
 
 ## Repository Structure
 - `olist_analysis.sql` — All 11 business queries (revenue, MoM growth, state delays, repeat buyers, category ratings)
-- `Olist_Ecommerce_Dashboard.pbix` — Interactive Power BI dashboard connected to MySQL
+- `Olist E-Commerce Sales & Delivery Dashboard.pbix` — Interactive Power BI dashboard connected to MySQL
 - `dashboard_screenshot.png` — Exported snapshot of the final report page
