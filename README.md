@@ -21,6 +21,6 @@ End-to-end data analytics project built using **MySQL** and **Power BI** on the 
 - **Impact on Reviews:** Late deliveries show a sharp drop in average customer review scores compared to on-time/early orders.
 
 ## Repository Structure
-- `olist_analysis.sql` — All 11 business queries (revenue, MoM growth, state delays, repeat buyers, category ratings)
+- `SQL` — All 11 business queries (revenue, MoM growth, state delays, repeat buyers, category ratings)
 - `Olist E-Commerce Sales & Delivery Dashboard.pbix` — Interactive Power BI dashboard connected to MySQL
-- `dashboard_screenshot.png` — Exported snapshot of the final report page
+- `Dashboard Screenshot/dashboard_screenshot.png` — Exported snapshot of the final report page
