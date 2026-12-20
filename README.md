@@ -3,7 +3,7 @@
 End-to-end data analytics project built using **MySQL** and **Power BI** on the Brazilian E-Commerce (Olist) dataset (7 relational tables) to analyze sales trends, delivery performance, customer retention, and review ratings.
 
 ## Dashboard Preview
-![Olist Power BI Dashboard](https://drive.google.com/file/d/1Bw26UXFHl36NI7TsB7tVSdysAxs_ViiT/view?usp=sharing)
+[Olist Power BI Dashboard](https://drive.google.com/file/d/1Bw26UXFHl36NI7TsB7tVSdysAxs_ViiT/view?usp=sharing)
 
 ## Key Metrics
 - **Delivered Orders:** 96,478
